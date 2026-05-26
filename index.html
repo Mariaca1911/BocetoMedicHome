@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MedicHome CS</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      :root {
+        --bg: #F7F9FC;
+        --surface: #FFFFFF;
+        --surface2: #EFF3F8;
+        --border: #DDE3ED;
+        --blue: #1A56DB;
+        --blue-light: #EBF0FD;
+        --blue-mid: #3B6FE8;
+        --teal: #0E9488;
+        --teal-light: #E6F6F4;
+        --text: #0F1624;
+        --muted: #5A6480;
+        --subtle: #9AA3B8;
+        --success: #059669;
+        --danger: #DC2626;
+        --warning: #D97706;
+      }
+      html { scroll-behavior: smooth; }
+      body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; -webkit-font-smoothing: antialiased; line-height: 1.6; }
+      input, textarea, select, button { font-family: inherit; }
+      ::-webkit-scrollbar { width: 5px; }
+      ::-webkit-scrollbar-track { background: transparent; }
+      ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+      ::placeholder { color: var(--subtle); }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
